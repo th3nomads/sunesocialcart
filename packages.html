@@ -23,6 +23,12 @@
   <link rel="icon" href="assets/logo.webp">
   <link rel="stylesheet" href="styles.css?v=20261114-celebration-trio">
   <title>Cart Pricing | Sun E. Social</title>
+  <style>
+    .signature-package.dessert-package{grid-template-columns:minmax(0,1fr);margin-top:34px}
+    .dessert-package .additional-menu-grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr))}
+    .dessert-package .signature-package-details>.additional-menu-note{margin-top:16px}
+    @media(max-width:700px){.signature-package.dessert-package{margin-top:24px}}
+  </style>
 </head>
 <body>
   <header class="site-header">
@@ -56,7 +62,7 @@
           <p class="signature-package-description">A beautifully styled charcuterie cart featuring <strong>12 thoughtfully</strong> curated food items, including halal meats, artisan cheeses, fresh fruit, crackers &amp; seasonal accompaniments, beautifully presented and made for gathering.</p>
 
           <div class="seasonal-package-pricing" aria-label="Charcuterie Cart pricing">
-            <span class="seasonal-price-label">Starting at</span>
+            <span class="seasonal-price-label">Charcuterie Cart starting at</span>
             <strong>$900</strong>
             <p>Includes up to 50 guests</p>
             <p><b>$18</b> per additional guest</p>
@@ -87,7 +93,7 @@
           <h2 class="package-title" id="scone-social-title">Afternoon Brunch Tea Cart</h2>
           <p class="signature-package-description">Charcuterie inspired by British afternoon traditions—with a Sun E. Social twist. Enjoy savory bites and beautifully arranged selections, including single-flavor homemade petite scones served with raspberry rose jam and clotted cream.</p>
           <div class="seasonal-package-pricing" aria-label="Afternoon Brunch Tea Cart pricing">
-            <span class="seasonal-price-label">Starting at</span>
+            <span class="seasonal-price-label">Afternoon Brunch Tea Cart starting at</span>
             <strong>$1,200</strong>
             <p>Includes up to 50 guests</p>
             <p><b>$19</b> per additional guest</p>
@@ -151,7 +157,8 @@
       </article>
 
 
-      <section class="additional-menu" aria-labelledby="milk-cake-bar-title" id="milk-cake-bar">
+      <section class="signature-package dessert-package" aria-labelledby="milk-cake-bar-title" id="milk-cake-bar">
+        <div class="signature-package-details">
         <p class="eyebrow">Sun E. Social Desserts</p>
         <h2 id="milk-cake-bar-title">Milk Cake Bar</h2>
         <p class="additional-menu-intro">Soft, milk-soaked sponge finished with light whipped cream. Book the cart or order milk cake for your own dessert table.</p>
@@ -174,7 +181,7 @@
           <article class="additional-menu-card">
             <h3>Staffed Milk Cake Cart</h3>
             <div class="seasonal-package-pricing" aria-label="Milk Cake Cart pricing">
-              <span class="seasonal-price-label">Starting at</span>
+              <span class="seasonal-price-label">Milk Cake Cart starting at</span>
               <strong>$750</strong>
               <p>Includes up to 100 guests</p>
               <p><b>$6.50</b> per additional guest beyond 100</p>
@@ -186,7 +193,7 @@
           <article class="additional-menu-card">
             <h3>Individual Tins for Pickup</h3>
             <div class="seasonal-package-pricing" aria-label="Milk cake tins for pickup pricing">
-              <span class="seasonal-price-label">Starting at</span>
+              <span class="seasonal-price-label">Milk Cake Pickup starting at</span>
               <strong>$70</strong>
               <p>Per dozen &middot; Minimum order: one dozen (12 tins)</p>
             </div>
@@ -194,40 +201,42 @@
           </article>
         </div>
         <p class="additional-menu-note" style="margin-top:16px"><strong>Delivery:</strong> $2 per mile beyond the first 10 miles.</p>
+        </div>
       </section>
 
-      <section class="additional-menu" aria-labelledby="additional-menu-title">
-        <p class="eyebrow">More ways to celebrate</p>
-        <h2 id="additional-menu-title">Additional Menu Offerings</h2>
-        <div class="additional-menu-grid">
-          <article class="additional-menu-card">
-            <h3>Cake Bar</h3>
-            <div class="seasonal-package-pricing" aria-label="Cake Bar pricing">
-              <span class="seasonal-price-label">Starting at</span>
+      <section class="signature-package dessert-package" id="cake-bar" aria-labelledby="cake-bar-title">
+        <div class="signature-package-details">
+          <p class="eyebrow">Sun E. Social Desserts</p>
+          <h2 id="cake-bar-title">Cake Bar</h2>
+          <div class="seasonal-package-pricing" aria-label="Cake Bar pricing">
+              <span class="seasonal-price-label">Cake Bar starting at</span>
               <strong>$490</strong>
               <p>Includes up to 100 guests</p>
             </div>
-            <p>Choose chocolate or vanilla cake with vanilla buttercream. Select 9 toppings and 4 drizzle sauces for your event, and let guests build their own slice.</p>
+          <p class="signature-package-description">Choose chocolate or vanilla cake with vanilla buttercream. Select 9 toppings and 4 drizzle sauces for your event, and let guests build their own slice.</p>
             <p><strong>Toppings:</strong> Strawberry shortcake crumble, Oreo, Biscoff, sprinkles, M&amp;M’s, fresh strawberries, coconut, toffee bits, mini chocolate chips, almonds, pecans, walnuts, and mini marshmallows.</p>
             <p><strong>Drizzle sauces:</strong> Caramel, white chocolate, chocolate, pistachio, dulce de leche, condensed milk, strawberry, and Biscoff.</p>
             <a class="button secondary" href="index.html?package=cake-bar#inquiry" aria-label="Inquire about Cake Bar">Inquire</a>
-          </article>
-          <article class="additional-menu-card" id="flan-bar">
-            <h3>Flan Bar</h3>
-            <div class="seasonal-package-pricing" aria-label="Flan Bar pricing">
-              <span class="seasonal-price-label">Starting at</span>
+          <p class="additional-menu-note">Customizations and travel are quoted separately.</p>
+        </div>
+      </section>
+
+      <section class="signature-package dessert-package" id="flan-bar" aria-labelledby="flan-bar-title">
+        <div class="signature-package-details">
+          <p class="eyebrow">Sun E. Social Desserts</p>
+          <h2 id="flan-bar-title">Flan Bar</h2>
+          <div class="seasonal-package-pricing" aria-label="Flan Bar pricing">
+              <span class="seasonal-price-label">Flan Bar starting at</span>
               <strong>$600</strong>
               <p>Includes up to 100 guests</p>
               <p><b>$6</b> per additional guest beyond 100</p>
             </div>
-            <p>Flan is a silky, creamy baked custard with a layer of golden caramel. Served in individual tins for up to 60 guests and by the slice for groups of 61 or more. Choose 6 toppings and 4 drizzle sauces for your event so guests can finish their flan their way.</p>
+          <p class="signature-package-description">Flan is a silky, creamy baked custard with a layer of golden caramel. Served in individual tins for up to 60 guests and by the slice for groups of 61 or more. Choose 6 toppings and 4 drizzle sauces for your event so guests can finish their flan their way.</p>
             <p><strong>Toppings:</strong> Strawberry shortcake crumble, Oreo, Biscoff, sprinkles, M&amp;M’s, fresh strawberries, coconut, toffee bits, mini chocolate chips, almonds, pecans, walnuts, and mini marshmallows.</p>
             <p><strong>Drizzle sauces:</strong> Caramel, white chocolate, chocolate, pistachio, dulce de leche, condensed milk, strawberry, and Biscoff.</p>
             <a class="button secondary" href="index.html?package=flan-bar#inquiry" aria-label="Inquire about Flan Bar">Inquire</a>
-          </article>
+          <p class="additional-menu-note">Customizations and travel are quoted separately.</p>
         </div>
-        <p class="additional-menu-tagline">Thoughtfully curated, customizable treats for every celebration.</p>
-        <p class="additional-menu-note">Additional guests, customizations, and travel are quoted separately. Inquire for personalized pricing.</p>
       </section>
 
       <section class="seasonal-cart" aria-labelledby="seasonal-cart-title">
@@ -244,7 +253,7 @@
             <h3>Caramel Apple Cart</h3>
             <p>Farm fresh apples served in individual cups, dipped or drizzled with your choice of homemade caramel, homemade dulce de leche, or both, and finished with your choice from six delicious toppings.</p>
             <div class="seasonal-package-pricing" aria-label="Caramel Apple Cart pricing">
-              <span class="seasonal-price-label">Starting at</span>
+              <span class="seasonal-price-label">Caramel Apple Cart starting at</span>
               <strong>$550</strong>
               <p><b>$5</b> per additional serving beyond 50</p>
             </div>
